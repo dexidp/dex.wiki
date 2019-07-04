@@ -40,17 +40,18 @@ Microsoft 	yes 	yes 	beta
 AuthProxy 	no 	no 	alpha 	Authentication proxies such as Apache2 mod_auth, etc.
 Bitbucket Cloud 	yes 	yes 	alpha 	
 
-Stable, beta, and alpha are defined as:
+**Stable, beta, and alpha are defined as:**
 
-    Stable: well tested, in active use, and will not change in backward incompatible ways.
-    Beta: tested and unlikely to change in backward incompatible ways.
-    Alpha: may be untested by core maintainers and is subject to change in backward incompatible ways.
+* Stable: well tested, in active use, and will not change in backward incompatible ways.
+* Beta: tested and unlikely to change in backward incompatible ways.
+* Alpha: may be untested by core maintainers and is subject to change in backward incompatible ways.
 
 All changes or deprecations of connector features will be announced in the release notes.
-Reporting a security vulnerability
+
+## Reporting a security vulnerability
 
 Due to their public nature, GitHub and mailing lists are NOT appropriate places for reporting vulnerabilities. Please refer to CoreOS's security disclosure process when reporting issues that may be security related.
 Getting help
 
-    For feature requests and bugs, file an issue.
-    For general discussion about both using and developing dex, join the dex-dev mailing list.
+* For feature requests and bugs, file an issue.
+* For general discussion about both using and developing dex, join the dex-dev mailing list.
