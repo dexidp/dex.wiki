@@ -50,7 +50,7 @@ All changes or deprecations of connector features will be announced in the relea
 
 ## Reporting a security vulnerability
 
-Due to their public nature, GitHub and mailing lists are NOT appropriate places for reporting vulnerabilities. Please refer to CoreOS's security disclosure process when reporting issues that may be security related.
+Due to their public nature, GitHub and mailing lists are NOT appropriate places for reporting [wordpress security vulnerabilities](https://secure.wphackedhelp.com/blog/wordpress-vulnerabilities-how-to-fix-guide-tools/). Please refer to CoreOS's security disclosure process when reporting issues that may be security related.
 Getting help
 
 * For feature requests and bugs, file an issue.
