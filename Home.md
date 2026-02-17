@@ -2,9 +2,6 @@
 
 A Federated OpenID Connect Provider. Our official febsite - [dexidp.io](https://dexidp.io/).
 
-<img src="https://img.shields.io/github/workflow/status/dexidp/dex/CI?style=flat-square" alt="GitHub Workflow Status">
-<a href="https://goreportcard.com/report/github.com/dexidp/dex" target="_blank"><img src="https://goreportcard.com/badge/github.com/dexidp/dex?style=flat-square" alt="Go Report Card"></a>
-
 ***
 
 Dex is an identity service that uses
